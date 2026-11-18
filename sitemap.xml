@@ -2,19 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://your-website-url.example.com/posts/who-is-the-worst-kicker/index.html</loc>
-    <lastmod>2026-11-13T07:29:43.059Z</lastmod>
+    <lastmod>2026-11-18T15:46:46.738Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
-    <lastmod>2026-11-02T15:50:37.265Z</lastmod>
+    <loc>https://your-website-url.example.com/posts/rushing-or-passing/index.html</loc>
+    <lastmod>2026-11-18T15:46:40.479Z</lastmod>
+  </url>
+  <url>
+    <loc>https://your-website-url.example.com/index.html</loc>
+    <lastmod>2026-11-02T15:55:13.645Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/about.html</loc>
     <lastmod>2026-11-02T15:50:37.275Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/index.html</loc>
-    <lastmod>2026-11-02T15:55:13.645Z</lastmod>
+    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
+    <lastmod>2026-11-02T15:50:37.265Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>

@@ -10,7 +10,29 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog about sports and data</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Fri, 13 Nov 2026 06:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:00:00 GMT</lastBuildDate>
+<item>
+  <title>Is Running or Passing More Important?</title>
+  <dc:creator>Enzin Randazzo</dc:creator>
+  <link>https://your-website-url.example.com/posts/rushing-or-passing/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+
+
+ ]]></description>
+  <category>football</category>
+  <category>rush</category>
+  <category>pass</category>
+  <category>NFL</category>
+  <guid>https://your-website-url.example.com/posts/rushing-or-passing/</guid>
+  <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+  <media:content url="https://your-website-url.example.com/posts/rushing-or-passing" medium="image"/>
+</item>
 <item>
   <title>Who is the Worst College Kicker?</title>
   <dc:creator>Enzin Randazzo</dc:creator>
